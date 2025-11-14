@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# gdsfactory outputs
+build/
+run_layouts/
+ref_layouts/
+
+# VS Code
+.vscode/
